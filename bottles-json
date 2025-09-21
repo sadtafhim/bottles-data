@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "brand": "Aquafina",
+    "capacity": "500ml",
+    "material": "Plastic",
+    "price": 20,
+    "weight": 15,
+    "usableYears": 0.2,
+    "suitableFor": "Cold only",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Aquafina_Bottle.jpg"
+  },
+  {
+    "id": 2,
+    "brand": "Evian",
+    "capacity": "1L",
+    "material": "Plastic",
+    "price": 80,
+    "weight": 25,
+    "usableYears": 0.3,
+    "suitableFor": "Cold only",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/49/Evian_Bottle.jpg"
+  },
+  {
+    "id": 3,
+    "brand": "Hydro Flask",
+    "capacity": "750ml",
+    "material": "Stainless Steel",
+    "price": 2500,
+    "weight": 350,
+    "usableYears": 8,
+    "suitableFor": "Hot & Cold",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Hydro_Flask_Water_Bottle.jpg"
+  },
+  {
+    "id": 4,
+    "brand": "Nestlé Pure Life",
+    "capacity": "1.5L",
+    "material": "Plastic",
+    "price": 100,
+    "weight": 30,
+    "usableYears": 0.5,
+    "suitableFor": "Cold only",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Nestle_Pure_Life_Bottle.jpg"
+  },
+  {
+    "id": 5,
+    "brand": "Nalgene",
+    "capacity": "1L",
+    "material": "Tritan (BPA-free plastic)",
+    "price": 1200,
+    "weight": 180,
+    "usableYears": 5,
+    "suitableFor": "Hot & Cold",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Nalgene_Bottle.jpg"
+  }
+]
